@@ -14,9 +14,35 @@
 
 #interviews notes, we want to loot every odd house or every even house, but not both. We can use dynamic programming to solve this problem efficiently.
 
-class Solution {
-public:
-    int rob(vector<int>& nums) {
-        
-    }
-};
+def maxLootRec(arr, n):
+    
+    # If no houses are left, return 0.
+    if n <= 0:
+        return 0
+  
+    # If only 1 house is left, rob it. 
+    if n == 1:
+        return arr[0]
+
+    # Two Choices: Rob the nth house and do not rob the nth house 
+    pick = arr[n - 1] + maxLootRec(arr, n - 2)
+    notPick = maxLootRec(arr, n - 1)
+
+    # Return the max of two choices
+    return max(pick, notPick)
+
+# Function to calculate the maximum stolen value
+def findMaxSum(arr):
+    n = len(arr)
+  
+    # Call the recursive function for n houses
+    return maxLootRec(arr, n)
+
+if __name__ == "__main__":
+    arr = [6, 5, 5, 7, 4]
+    print(findMaxSum(arr))
+
+# output:
+# 15
+
+# [Done] exited with code=0 in 0.071 seconds
