@@ -5,4 +5,8 @@ Stickler the thief (person)
 
 Given an array, arr[] where arr[i] represents the amount of money in the i-th house. Find the maximum amount he can loot.
 
-function(lootmaxing(arr):    
+function(lootmaxing(arr[i]):    {
+if(x=2, skip) else
+ add+1
+}
+return max_loot
