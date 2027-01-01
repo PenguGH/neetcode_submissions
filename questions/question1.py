@@ -10,3 +10,5 @@ if(x=2, skip) else
  add+1
 }
 return max_loot
+
+#interviews notes, we want to loot every odd house or every even house, but not both. We can use dynamic programming to solve this problem efficiently.
