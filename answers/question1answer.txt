@@ -1,0 +1,15 @@
+The LeetCode equivalent of the "Stickler Thief" problem is LeetCode 198: House Robber.
+
+Problem Comparison
+
+• LeetCode Title: House Robber (#198)
+• GeeksforGeeks Title: Stickler Thief
+• Core Concept: Both problems ask you to find the maximum sum of non-adjacent elements in an array, which is a classic Dynamic Programming problem.
+
+Related Variations
+
+If you are practicing this pattern on LeetCode, you can also check out its follow-up problems:
+• LeetCode 213: House Robber II (The houses are arranged in a circle instead of a straight line).
+• LeetCode 337: House Robber III (The houses are arranged in a binary tree).
+Would you like me to:
+Provide the optimal code solution (in Python, Java, C++, etc.)Walk through the Dynamic Programming intuition and recurrence relationExplain how to optimize the space complexity to \(O(1)\)
