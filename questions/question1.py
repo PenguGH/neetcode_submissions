@@ -1,3 +1,4 @@
+# LeetCode 198: House Robber.
 Stickler the thief (person)
  wants to loot money from the houses arranged in a line. (so we use an array)
 
